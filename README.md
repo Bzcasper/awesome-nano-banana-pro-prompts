@@ -1,4 +1,3 @@
-
 <a href="https://youmind.com/en-US/nano-banana-pro-prompts">
   <img src="https://marketing-assets.youmind.com/campaigns/nano-banana-pro-prompts-og-hq.png" alt="Nano Banana Pro Prompts" width="100%" />
 </a>
@@ -8,6 +7,7 @@
 </a>
 
 > 💡 🎨 Check out our GPT Image 2 Prompts Collection — the next-generation image model, updated daily 👉 [awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
 # 🚀 Awesome Nano Banana Pro Prompts
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
@@ -22,7 +22,7 @@
 
 ---
 
-[![English](https://img.shields.io/badge/English-Current-brightgreen)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-Click%20to%20View-lightgrey)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-Click%20to%20View-lightgrey)](README_ko-KR.md) [![ไทย](https://img.shields.io/badge/%E0%B9%84%E0%B8%97%E0%B8%A2-Click%20to%20View-lightgrey)](README_th-TH.md) [![Tiếng Việt](https://img.shields.io/badge/Ti%E1%BA%BFng%20Vi%E1%BB%87t-Click%20to%20View-lightgrey)](README_vi-VN.md) [![हिन्दी](https://img.shields.io/badge/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-Click%20to%20View-lightgrey)](README_hi-IN.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-Click%20to%20View-lightgrey)](README_es-ES.md) [![Español (Latinoamérica)](https://img.shields.io/badge/Espa%C3%B1ol%20(Latinoam%C3%A9rica)-Click%20to%20View-lightgrey)](README_es-419.md) [![Deutsch](https://img.shields.io/badge/Deutsch-Click%20to%20View-lightgrey)](README_de-DE.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-Click%20to%20View-lightgrey)](README_fr-FR.md) [![Italiano](https://img.shields.io/badge/Italiano-Click%20to%20View-lightgrey)](README_it-IT.md) [![Português (Brasil)](https://img.shields.io/badge/Portugu%C3%AAs%20(Brasil)-Click%20to%20View-lightgrey)](README_pt-BR.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-Click%20to%20View-lightgrey)](README_pt-PT.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Click%20to%20View-lightgrey)](README_tr-TR.md)
+[![English](https://img.shields.io/badge/English-Current-brightgreen)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-Click%20to%20View-lightgrey)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-Click%20to%20View-lightgrey)](README_ko-KR.md) [![ไทย](https://img.shields.io/badge/%E0%B9%84%E0%B8%97%E0%B8%A2-Click%20to%20View-lightgrey)](README_th-TH.md) [![Tiếng Việt](https://img.shields.io/badge/Ti%E1%BA%BFng%20Vi%E1%BB%87t-Click%20to%20View-lightgrey)](README_vi-VN.md) [![हिन्दी](https://img.shields.io/badge/%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-Click%20to%20View-lightgrey)](README_hi-IN.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-Click%20to%20View-lightgrey)](README_es-ES.md) [![Español (Latinoamérica)](<https://img.shields.io/badge/Espa%C3%B1ol%20(Latinoam%C3%A9rica)-Click%20to%20View-lightgrey>)](README_es-419.md) [![Deutsch](https://img.shields.io/badge/Deutsch-Click%20to%20View-lightgrey)](README_de-DE.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-Click%20to%20View-lightgrey)](README_fr-FR.md) [![Italiano](https://img.shields.io/badge/Italiano-Click%20to%20View-lightgrey)](README_it-IT.md) [![Português (Brasil)](<https://img.shields.io/badge/Portugu%C3%AAs%20(Brasil)-Click%20to%20View-lightgrey>)](README_pt-BR.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-Click%20to%20View-lightgrey)](README_pt-PT.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Click%20to%20View-lightgrey)](README_tr-TR.md)
 
 ---
 
@@ -38,14 +38,13 @@
 
 Why use our gallery?
 
-| Feature | GitHub README | youmind.com Gallery |
-|---------|--------------|---------------------|
-| 🎨 Visual Layout | Linear list | Beautiful Masonry Grid |
-| 🔍 Search | Ctrl+F only | Full-text search with filters |
-| 🤖 AI One-Click Generation | - | AI one-click generation |
-| 📱 Mobile | Basic | Fully responsive |
-| 🏷️ Categories | - | Category browsing |
-
+| Feature                    | GitHub README | youmind.com Gallery           |
+| -------------------------- | ------------- | ----------------------------- |
+| 🎨 Visual Layout           | Linear list   | Beautiful Masonry Grid        |
+| 🔍 Search                  | Ctrl+F only   | Full-text search with filters |
+| 🤖 AI One-Click Generation | -             | AI one-click generation       |
+| 📱 Mobile                  | Basic         | Fully responsive              |
+| 🏷️ Categories              | -             | Category browsing             |
 
 ### 🏷️ Browse by Category
 
@@ -128,6 +127,7 @@ Why use our gallery?
 Some prompts support **dynamic arguments** using [Raycast Snippets](https://raycast.com/help/snippets) syntax. Look for the 🚀 Raycast Friendly badge!
 
 **Example:**
+
 ```
 A quote card with "{argument name="quote" default="Stay hungry, stay foolish"}"
 by {argument name="author" default="Steve Jobs"}
@@ -141,11 +141,11 @@ When used in Raycast, you can dynamically replace the arguments for quick iterat
 
 <div align="center">
 
-| Metric | Count |
-|--------|-------|
-| 📝 Total Prompts | **15697** |
-| ⭐ Featured | **9** |
-| 🔄 Last Updated | **Sunday, September 27, 2026 at 12:07:55 AM UTC** |
+| Metric           | Count                                             |
+| ---------------- | ------------------------------------------------- |
+| 📝 Total Prompts | **15697**                                         |
+| ⭐ Featured      | **9**                                             |
+| 🔄 Last Updated  | **Sunday, September 27, 2026 at 12:07:55 AM UTC** |
 
 </div>
 
@@ -249,7 +249,7 @@ M3 — How to Use: 4 usage methods + icons
 M4 — Key Metrics: 5 EXACT data points
 Format: [icon] [Label] [Bold Value] [Unit]
 FOOD: Calories: [X] kcal/100g, Carbs: [X]g (fiber [X]g, sugar [X]g), Protein: [X]g, [Key Vitamin]: [X]mg ([X]% DV), [Key Mineral]: [X]mg ([X]% DV)
-MEDICINE:Active: [name], Strength: [X] mg, Onset: [X] min, Duration: [X] hrs, Half-life: [X] hrs 
+MEDICINE:Active: [name], Strength: [X] mg, Onset: [X] min, Duration: [X] hrs, Half-life: [X] hrs
 TECH:Chip: [model], Battery: [X] hrs, Weight: [X]g,[Key spec]: [value], Connectivity: [protocols]
 M5 — Who It's For: 4 recommended groups with green checkmark icons | 3 caution groups with amber warning icons
 M6 — Important Notes: 4 precautions + warning icons
@@ -1176,7 +1176,7 @@ A prompt for generating a realistic full-body or three-quarter portrait of a tee
 #### 📝 Prompt
 
 ```
-Keep the same features of the attached person, without changes. Reference picture: photo sent.  
+Keep the same features of the attached person, without changes. Reference picture: photo sent.
 Face: keep the exact same person as the reference picture. Format:
 Create a highly realistic full-body to three-quarter portrait of a 17-year-old boy using the uploaded reference image as the exact facial identity reference. Keep the face 100% unchanged, including facial features, face shape, hairstyle, skin tone, and natural appearance. He is wearing a premium deep red full-sleeve button-up shirt with the sleeves slightly rolled up, paired with black trousers. Add a simple silver chain and stylish rectangular black/silver-frame sunglasses. His hair is thick, voluminous dark brown-black hair, neatly styled with a clean side sweep, lifted front, and naturally tapered sides. He is standing in a relaxed, confident attitude pose with one hand in his pocket and his body slightly turned toward the camera. Background is a dark rustic outdoor/indoor setting with a wooden doorway and subtle blurred details. Warm cinematic lighting focused naturally on the subject, realistic shadows, detailed shirt texture and folds, natural skin texture, sharp face, shallow depth of field, profession
 ```
@@ -1916,7 +1916,7 @@ Analyze the product and create a high-resolution, photorealistic, professional a
 1. PRODUCT OVERVIEW; name, category, materials, dimensions/size, key features, and brand colors.
 2. PRODUCT USAGE/HERO VIEWS - front, back, side, 3/4, and functional/use view where relevant.
 3. PRODUCT CLOSE-UPS - logo/label, texture/material, key components, packaging details, and other important identifying features.
-4. PACKAGING / CONSTRUCTION - relevant packaging or structural views where applicable. 
+4. PACKAGING / CONSTRUCTION - relevant packaging or structural views where applicable.
 The entire sheet must function as a visual continuity bible for AI image/video production. Every product view must depict the exact same physical product with absolute consistency. Do not redesign, add variants, alter branding, or change proportions. Use cean typography, clear section labels, thin dividers, balanced spacing, sophisticated production-design aesthetic.
 ```
 
@@ -2412,23 +2412,23 @@ Comprehensive prompts for both a professional product shot of a strawberry milks
 #### 📝 Prompt
 
 ```
-A high-quality professional product photograph of a premium {argument name="flavor" default="strawberry"} milkshake served in a tall transparent glass, centered against a soft {argument name="background color" default="pastel pink"} seamless studio background. The milkshake has a thick creamy texture, glossy syrup dripping inside the glass, a generous swirl of whipped cream on top, fresh fruit slices, and delicate sugar sprinkles. Realistic condensation droplets cover the glass with soft reflections from the studio lights. Elegant soft lighting creates subtle natural shadows beneath the glass. Ultra-sharp focus, DSLR macro beverage photography, premium café advertisement style, hyper realistic, clean commercial composition, 8K. 
+A high-quality professional product photograph of a premium {argument name="flavor" default="strawberry"} milkshake served in a tall transparent glass, centered against a soft {argument name="background color" default="pastel pink"} seamless studio background. The milkshake has a thick creamy texture, glossy syrup dripping inside the glass, a generous swirl of whipped cream on top, fresh fruit slices, and delicate sugar sprinkles. Realistic condensation droplets cover the glass with soft reflections from the studio lights. Elegant soft lighting creates subtle natural shadows beneath the glass. Ultra-sharp focus, DSLR macro beverage photography, premium café advertisement style, hyper realistic, clean commercial composition, 8K.
 
-Create a hyper-realistic exploded vertical infographic composition of a premium strawberry milkshake. 
-Top → Bottom structure: 
-Fresh Strawberry Garnish 
-→ Whipped Cream 
-→ Strawberry Syrup 
-→ Creamy Strawberry Shake 
-→ Crushed Ice 
-→ Transparent Glass Base 
-All elements must be perfectly centered, evenly spaced, and vertically aligned. Show realistic strawberry texture, fluffy whipped cream, glossy syrup, thick creamy milkshake consistency, translucent ice, and realistic glass reflections. Use a soft pastel pink seamless studio background with elegant café lighting and subtle realistic shadows beneath each floating element. Ultra-sharp DSLR macro beverage photography, premium dessert drink infographic aesthetic, clean professional composition, hyper realistic, 8K. 
-Add clean minimalist infographic text labels with thin pointer lines using these exact labels: 
-"Strawberry" 
-"Whipped Cream" 
-"Strawberry Syrup" 
-"Milkshake" 
-"Ice" 
+Create a hyper-realistic exploded vertical infographic composition of a premium strawberry milkshake.
+Top → Bottom structure:
+Fresh Strawberry Garnish
+→ Whipped Cream
+→ Strawberry Syrup
+→ Creamy Strawberry Shake
+→ Crushed Ice
+→ Transparent Glass Base
+All elements must be perfectly centered, evenly spaced, and vertically aligned. Show realistic strawberry texture, fluffy whipped cream, glossy syrup, thick creamy milkshake consistency, translucent ice, and realistic glass reflections. Use a soft pastel pink seamless studio background with elegant café lighting and subtle realistic shadows beneath each floating element. Ultra-sharp DSLR macro beverage photography, premium dessert drink infographic aesthetic, clean professional composition, hyper realistic, 8K.
+Add clean minimalist infographic text labels with thin pointer lines using these exact labels:
+"Strawberry"
+"Whipped Cream"
+"Strawberry Syrup"
+"Milkshake"
+"Ice"
 "Glass"
 ```
 
@@ -2601,7 +2601,7 @@ A prompt for creating cinematic YouTube thumbnails using an uploaded image, spec
 #### 📝 Prompt
 
 ```
-Acting as a professional graphics designer and a thumbnail designer, use the attached image to create a high-quality cinematic, attractive and bold Montserrat font text style for the caption. 
+Acting as a professional graphics designer and a thumbnail designer, use the attached image to create a high-quality cinematic, attractive and bold Montserrat font text style for the caption.
 
 The caption of the thumbnail is  ["{argument name="caption_text" default="You Don't Need To Edit Anymore... AI is Here Now"}"]. Make sure to use nice images for the blended background effects. My aspect ratio is 16:9
 ```
@@ -5842,11 +5842,11 @@ A complex prompt system that transforms any subject into a mechanical wooden kin
 #### 📝 Prompt
 
 ```
-1. The Semantic Inference Engine (Dynamic Material Mapping):  
+1. The Semantic Inference Engine (Dynamic Material Mapping):
 Input A is ANY Topic (Object, Animal, Plant, or Concept).
 Analyze the subject's inherent properties and map them to Artisanal Materials:
-The Primary Body (The Chassis): Infer the subject's main color/weight and assign a corresponding Hardwood. 
-The Accents (The Inlay): Infer the subject's patterns or details and assign a contrasting Marquetry Material. 
+The Primary Body (The Chassis): Infer the subject's main color/weight and assign a corresponding Hardwood.
+The Accents (The Inlay): Infer the subject's patterns or details and assign a contrasting Marquetry Material.
 The Mechanics (The Skeleton): Infer the subject's joints or power source and assign Metal Hardware.
 2. The "Immutable" Container (The Automaton):
 Goal: A "Da Vinci Workshop" Product Shot.
